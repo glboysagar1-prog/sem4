@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTU AI Learning Portal - Sem 4 CE</title>
+    <meta name="description" content="Access all your Sem 4 CE GTU study materials, papers, and notes in one unified, intelligent platform.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tabler Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <header class="app-header">
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon"><i class="ti ti-brain"></i></div>
+                <div class="logo-text">
+                    <h1>GTU AI Portal</h1>
+                    <p>Sem 4 CE Intelligence</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <div class="search-bar">
+                    <i class="ti ti-search"></i>
+                    <input type="text" id="searchInput" placeholder="Search topics, subjects, or years...">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        <aside class="sidebar">
+            <div class="filter-section">
+                <h3>Subjects</h3>
+                <ul id="subjectFilters" class="filter-list">
+                    <!-- Filters dynamically populated -->
+                </ul>
+            </div>
+            
+            <div class="filter-section">
+                <h3>Quality</h3>
+                <ul class="filter-list" id="qualityFilters">
+                    <li>
+                        <label class="filter-label">
+                            <input type="checkbox" value="high" class="quality-checkbox" checked>
+                            <span class="custom-checkbox"></span>
+                            Official GTU Papers (High)
+                        </label>
+                    </li>
+                    <li>
+                        <label class="filter-label">
+                            <input type="checkbox" value="medium" class="quality-checkbox" checked>
+                            <span class="custom-checkbox"></span>
+                            Community Notes (Medium)
+                        </label>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+
+        <section class="content-area">
+            <div class="content-header">
+                <h2 id="viewTitle">All Materials</h2>
+                <div class="stats" id="resultCount">Loading resources...</div>
+            </div>
+
+            <div class="grid-container" id="materialsGrid">
+                <!-- Cards dynamically populated -->
+                <div class="loader">
+                    <div class="spinner"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

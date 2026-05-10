@@ -1,0 +1,480 @@
+2026-05-09 22:18:32,214 [INFO] Starting journey at: https://gtustudy.in
+2026-05-09 22:18:33,016 [INFO] State: HOMEPAGE | Depth: 0 | URL: https://gtustudy.in
+2026-05-09 22:18:46,129 [INFO] State: CE_SECTION | Depth: 1 | URL: https://gtustudy.in/gtu-be-computer-engineering-syllabus/
+2026-05-09 22:18:55,000 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3110005.pdf
+2026-05-09 22:18:58,812 [INFO] HTTP Request: GET https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3110005.pdf "HTTP/1.1 200 OK"
+2026-05-09 22:19:05,360 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3110007.pdf
+2026-05-09 22:19:05,360 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,361 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3110013.pdf
+2026-05-09 22:19:05,361 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,361 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3110014.pdf
+2026-05-09 22:19:05,361 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,361 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3110003.pdf
+2026-05-09 22:19:05,361 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,361 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3110006.pdf
+2026-05-09 22:19:05,361 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,361 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3110015.pdf
+2026-05-09 22:19:05,361 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,362 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3110016.pdf
+2026-05-09 22:19:05,362 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,362 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3110018.pdf
+2026-05-09 22:19:05,362 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,362 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3110002.pdf
+2026-05-09 22:19:05,362 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,362 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3130004.pdf
+2026-05-09 22:19:05,362 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,362 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3130006.pdf
+2026-05-09 22:19:05,362 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,362 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3130007.pdf
+2026-05-09 22:19:05,362 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,362 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3130008.pdf
+2026-05-09 22:19:05,362 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,362 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3130702.pdf
+2026-05-09 22:19:05,362 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,362 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3130703.pdf
+2026-05-09 22:19:05,362 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,362 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3130704.pdf
+2026-05-09 22:19:05,362 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,362 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3140702.pdf
+2026-05-09 22:19:05,362 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,362 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3140705.pdf
+2026-05-09 22:19:05,362 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,362 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3140707.pdf
+2026-05-09 22:19:05,362 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,363 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3140708.pdf
+2026-05-09 22:19:05,363 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,363 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3140709.pdf
+2026-05-09 22:19:05,363 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,363 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3150004.pdf
+2026-05-09 22:19:05,363 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,363 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3150005.pdf
+2026-05-09 22:19:05,363 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,363 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3150703.pdf
+2026-05-09 22:19:05,363 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,363 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3150709.pdf
+2026-05-09 22:19:05,363 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,363 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3150710.pdf
+2026-05-09 22:19:05,363 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,363 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3150711.pdf
+2026-05-09 22:19:05,363 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,363 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3150712.pdf
+2026-05-09 22:19:05,363 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,363 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3150713.pdf
+2026-05-09 22:19:05,363 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,363 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3150714.pdf
+2026-05-09 22:19:05,363 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,363 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3160002.pdf
+2026-05-09 22:19:05,363 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,363 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3160003.pdf
+2026-05-09 22:19:05,363 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,363 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3160704.pdf
+2026-05-09 22:19:05,363 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,363 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3160707.pdf
+2026-05-09 22:19:05,363 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,364 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3160712.pdf
+2026-05-09 22:19:05,364 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,364 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3160713.pdf
+2026-05-09 22:19:05,364 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,364 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3160714.pdf
+2026-05-09 22:19:05,364 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,364 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3160715.pdf
+2026-05-09 22:19:05,364 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,364 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3160716.pdf
+2026-05-09 22:19:05,364 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,364 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3160717.pdf
+2026-05-09 22:19:05,364 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,364 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3170001.pdf
+2026-05-09 22:19:05,364 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,364 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3170701.pdf
+2026-05-09 22:19:05,364 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,364 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3170710.pdf
+2026-05-09 22:19:05,364 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,364 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3170716.pdf
+2026-05-09 22:19:05,364 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,364 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3170717.pdf
+2026-05-09 22:19:05,364 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,364 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3170718.pdf
+2026-05-09 22:19:05,364 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,364 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3170719.pdf
+2026-05-09 22:19:05,364 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,364 [INFO] Downloading resource: download from https://www.mbit.edu.in/wp-content/uploads/2021/10/3170720_Information-Security.pdf
+2026-05-09 22:19:05,364 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,364 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3170721.pdf
+2026-05-09 22:19:05,364 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,364 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3170722.pdf
+2026-05-09 22:19:05,364 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,365 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3170723.pdf
+2026-05-09 22:19:05,365 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,365 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3170724.pdf
+2026-05-09 22:19:05,365 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,365 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3170725.pdf
+2026-05-09 22:19:05,365 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,365 [INFO] Downloading resource: download from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3170726.pdf
+2026-05-09 22:19:05,365 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,365 [INFO] Downloading resource: download from https://www.mbit.edu.in/wp-content/uploads/2021/10/3180701_Internship_Project.pdf
+2026-05-09 22:19:05,365 [INFO] File already exists, skipping.
+2026-05-09 22:19:05,365 [INFO] State: RESOURCE_PAGE | Depth: 2 | URL: https://gtustudy.in/gtu-old-papers/
+2026-05-09 22:19:16,647 [INFO] State: CE_SECTION | Depth: 3 | URL: https://gtustudy.in/gtu-be-computer-engineering-old-papers/
+2026-05-09 22:19:28,421 [INFO] State: SEM4_SECTION | Depth: 3 | URL: https://gtustudy.in/computer-engineering-sem-4-old-paper/
+2026-05-09 22:19:42,423 [INFO] Downloading resource: winter-2024 from https://gtu.ac.in/uploads/W2024/BE/3140702.pdf
+2026-05-09 22:19:44,758 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/W2024/BE/3140702.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:19:44,759 [WARNING] Download failed with status: 403
+2026-05-09 22:19:47,352 [INFO] Downloading resource: winter 2023 from https://gtu.ac.in/uploads/W2023/BE/3140702.pdf
+2026-05-09 22:19:52,008 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/W2023/BE/3140702.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:19:52,009 [WARNING] Download failed with status: 403
+2026-05-09 22:19:54,881 [INFO] Downloading resource: summer-2023 from https://gtu.ac.in/uploads/S2023/BE/3140702.pdf
+2026-05-09 22:19:56,250 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/S2023/BE/3140702.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:19:56,250 [WARNING] Download failed with status: 403
+2026-05-09 22:19:58,992 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1sPs8Wk8hMD_D51-C1SZNON1u8AfiGq1K/view?usp=share_link
+2026-05-09 22:20:00,871 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1NTQOgZ7UnNkDjANhfWzQScWqtt0cURwg/view?usp=share_link
+2026-05-09 22:20:02,401 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1JiMfRorRDDoMk841FVpD3GtbWDri9Hjw/view?usp=share_link
+2026-05-09 22:20:04,328 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/1xl8f0uy2X6Gp8zDpevDD3YxHWmU325A_/view?usp=share_link
+2026-05-09 22:20:06,680 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1jTvl_sFYlJQnOwM2ej06pCospxg5NOxe/view?usp=share_link
+2026-05-09 22:20:09,562 [INFO] Downloading resource: winter-2024 from https://gtu.ac.in/uploads/W2024/BE/3140705.pdf
+2026-05-09 22:20:12,475 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/W2024/BE/3140705.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:20:12,476 [WARNING] Download failed with status: 403
+2026-05-09 22:20:14,832 [INFO] Downloading resource: summer-2024 from https://gtu.ac.in/uploads/s2024/BE/3140705.pdf
+2026-05-09 22:20:16,820 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/s2024/BE/3140705.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:20:16,822 [WARNING] Download failed with status: 403
+2026-05-09 22:20:19,750 [INFO] Downloading resource: winter-2023 from https://gtu.ac.in/uploads/w2023/BE/3140705.pdf
+2026-05-09 22:20:21,029 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/w2023/BE/3140705.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:20:21,030 [WARNING] Download failed with status: 403
+2026-05-09 22:20:22,957 [INFO] Downloading resource: summer-2023 from https://gtu.ac.in/uploads/S2023/BE/3140705.pdf
+2026-05-09 22:20:26,318 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/S2023/BE/3140705.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:20:26,318 [WARNING] Download failed with status: 403
+2026-05-09 22:20:28,947 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1EoVEPGTxS6tXal0TYFNO3PT7KgYB5FhZ/view?usp=share_link
+2026-05-09 22:20:30,883 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1TxZOPWUmSN_jugwvrPd9YEYfQJeSAi6V/view?usp=share_link
+2026-05-09 22:20:33,755 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1AVxo9EmmO3-bBcpV-BcADQE067Tq9foz/view?usp=share_link
+2026-05-09 22:20:35,506 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/1W7V2MSOi3qpUay7GNF-Ul2HvS_WWG-S3/view?usp=share_link
+2026-05-09 22:20:38,021 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1bLLT1w54zqRJ2mplHiBGT0xq1S6LramH/view?usp=share_link
+2026-05-09 22:20:40,044 [INFO] Downloading resource: summer-2020 from https://drive.google.com/file/d/1YMkxnst2F_v5jiogydkPhx6ZfbEg-j3Y/view?usp=share_link
+2026-05-09 22:20:42,355 [INFO] Downloading resource: winter-2024 from https://gtu.ac.in/uploads/W2024/BE/3140707.pdf
+2026-05-09 22:20:44,675 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/W2024/BE/3140707.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:20:44,676 [WARNING] Download failed with status: 403
+2026-05-09 22:20:47,187 [INFO] Downloading resource: summer-2024 from https://gtu.ac.in/uploads/s2024/BE/3140707.pdf
+2026-05-09 22:20:50,610 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/s2024/BE/3140707.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:20:50,611 [WARNING] Download failed with status: 403
+2026-05-09 22:20:52,582 [INFO] Downloading resource: winter-2023 from https://gtu.ac.in/uploads/W2023/BE/3140707.pdf
+2026-05-09 22:20:55,496 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/W2023/BE/3140707.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:20:55,496 [WARNING] Download failed with status: 403
+2026-05-09 22:20:57,067 [INFO] Downloading resource: summer-2023 from https://gtu.ac.in/uploads/S2023/BE/3140707.pdf
+2026-05-09 22:20:58,390 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/S2023/BE/3140707.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:20:58,391 [WARNING] Download failed with status: 403
+2026-05-09 22:21:00,336 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1_F-clgoDdFQEODTB8mOjGYEGhrEGVWsD/view?usp=share_link
+2026-05-09 22:21:02,540 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1J3B5fy-FgsvJEQOBfjRandz7HtHyycsU/view?usp=share_link
+2026-05-09 22:21:04,656 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1vgEAtj-UrpEwM_07Ey_ip3ZqPk1SMe2X/view?usp=share_link
+2026-05-09 22:21:06,904 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/13vnZrwnDqHGh00bPtX2Vq-MtnUCwYVB4/view?usp=share_link
+2026-05-09 22:21:08,990 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1hQU9cebxzw37ucLUfbzDYyL9g2BGDS4Q/view?usp=share_link
+2026-05-09 22:21:10,782 [INFO] Downloading resource: summer-2020 from https://drive.google.com/file/d/1hE_Tds2vWW4IaecyAYw6X_-Rj4wJd8xX/view?usp=share_link
+2026-05-09 22:21:12,446 [INFO] Downloading resource: winter-2024 from https://gtu.ac.in/uploads/W2024/BE/3140708.pdf
+2026-05-09 22:21:14,052 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/W2024/BE/3140708.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:21:14,053 [WARNING] Download failed with status: 403
+2026-05-09 22:21:15,753 [INFO] Downloading resource: summer-2024 from https://gtu.ac.in/uploads/s2024/BE/3140708.pdf
+2026-05-09 22:21:17,660 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/s2024/BE/3140708.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:21:17,661 [WARNING] Download failed with status: 403
+2026-05-09 22:21:19,795 [INFO] Downloading resource: winter-2023 from https://gtu.ac.in/uploads/w2023/BE/3140708.pdf
+2026-05-09 22:21:21,604 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/w2023/BE/3140708.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:21:21,605 [WARNING] Download failed with status: 403
+2026-05-09 22:21:24,426 [INFO] Downloading resource: summer-2023 from https://gtu.ac.in/uploads/S2023/BE/3140708.pdf
+2026-05-09 22:21:25,397 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/S2023/BE/3140708.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:21:25,397 [WARNING] Download failed with status: 403
+2026-05-09 22:21:27,306 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1h-3pQuTsUNmhrjU1RvmOPN-TGBR9dAY5/view?usp=share_link
+2026-05-09 22:21:29,875 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1c-eXsw3EAOe_bdNRJAs7M4TG_5mKhHXv/view?usp=share_link
+2026-05-09 22:21:31,401 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1OqBuwIs5otq3zZagdJezcyL6IUCiQlC3/view?usp=share_link
+2026-05-09 22:21:33,652 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/1gyEMzlgPEGQxFm0xAcogUixIBV0m_u4N/view?usp=share_link
+2026-05-09 22:21:36,359 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/13B_AhwtpA-tzDo7y6qWYZ8T0EGxs-jin/view?usp=share_link
+2026-05-09 22:21:39,084 [INFO] Downloading resource: summer-2020 from https://drive.google.com/file/d/1KKWvyFpdu-qEkhjpykKJgBI4DZ-T5iOC/view?usp=share_link
+2026-05-09 22:21:40,664 [INFO] Downloading resource: winter-2024 from https://gtu.ac.in/uploads/W2024/BE/3140709.pdf
+2026-05-09 22:21:41,763 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/W2024/BE/3140709.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:21:41,764 [WARNING] Download failed with status: 403
+2026-05-09 22:21:43,712 [INFO] Downloading resource: summer-2024 from https://gtu.ac.in/uploads/s2024/BE/3140709.pdf
+2026-05-09 22:21:45,055 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/s2024/BE/3140709.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:21:45,056 [WARNING] Download failed with status: 403
+2026-05-09 22:21:46,989 [INFO] Downloading resource: winter-2023 from https://gtu.ac.in/uploads/w2023/BE/3140709.pdf
+2026-05-09 22:21:49,250 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/w2023/BE/3140709.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:21:49,251 [WARNING] Download failed with status: 403
+2026-05-09 22:21:51,956 [INFO] Downloading resource: summer-2023 from https://gtu.ac.in/uploads/S2023/BE/3140709.pdf
+2026-05-09 22:21:53,140 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/S2023/BE/3140709.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:21:53,141 [WARNING] Download failed with status: 403
+2026-05-09 22:21:56,115 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1mF9u-BkzJQbAswtxatJKRKoBycDvt12C/view?usp=share_link
+2026-05-09 22:21:58,001 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1M2xR3SQFpI1hVh-n1K9d8sJ8IHaGxtFC/view?usp=share_link
+2026-05-09 22:21:59,864 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/1qwQ9Uz2D2Zm_ImcLu14Ju-wIYEpBCtg2/view?usp=share_link
+2026-05-09 22:22:02,152 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/16LYUs53OUiv0PwjCWGTCX3tbTrQzA3B0/view?usp=share_link
+2026-05-09 22:22:04,069 [INFO] Downloading resource: summer-2020 from https://drive.google.com/file/d/16JosLOfGXcJ07vp05hOYMOfiGmDpWEJD/view?usp=share_link
+2026-05-09 22:22:06,572 [INFO] State: SEM4_SECTION | Depth: 3 | URL: https://gtustudy.in/information-technology-sem-4-old-paper/
+2026-05-09 22:22:15,752 [INFO] State: SEM4_SECTION | Depth: 3 | URL: https://gtustudy.in/mechanical-engineering-sem-4-old-paper/
+2026-05-09 22:22:25,577 [INFO] Downloading resource: winter-2023 from https://gtu.ac.in/uploads/W2023/BE/3141901.pdf
+2026-05-09 22:22:27,104 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/W2023/BE/3141901.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:22:27,104 [WARNING] Download failed with status: 403
+2026-05-09 22:22:29,717 [INFO] Downloading resource: summer-2023 from https://gtu.ac.in/uploads/S2023/BE/3141901.pdf
+2026-05-09 22:22:31,651 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/S2023/BE/3141901.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:22:31,651 [WARNING] Download failed with status: 403
+2026-05-09 22:22:34,540 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1uKcrhOBuyQ8uu48deNXJMofxg-I6r9Q9/view?usp=share_link
+2026-05-09 22:22:36,371 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1jCbc978nFC2kkqMvHb8MqRlb0f4wMC1L/view?usp=share_link
+2026-05-09 22:22:38,285 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1WBnRiNrFqhq9UP5foRVScvsqUbGSpdn2/view?usp=share_link
+2026-05-09 22:22:40,822 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/12KptcebPEWR0Y9RPTZUFeM9ChdXkHRyn/view?usp=share_link
+2026-05-09 22:22:42,819 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1xLr5EZz2gF8X26hJ6ZmJ76R_vc7vByFI/view?usp=share_link
+2026-05-09 22:22:45,024 [INFO] Downloading resource: summer-2020 from https://drive.google.com/file/d/1VdEAC7jwVZXz8cz01TSb1DZCeAjCtibe/view?usp=share_link
+2026-05-09 22:22:47,491 [INFO] Downloading resource: winter-2023 from https://gtu.ac.in/uploads/W2023/BE/3141906.pdf
+2026-05-09 22:22:48,634 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/W2023/BE/3141906.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:22:48,635 [WARNING] Download failed with status: 403
+2026-05-09 22:22:50,944 [INFO] Downloading resource: summer-2023 from https://gtu.ac.in/uploads/S2023/BE/3141906.pdf
+2026-05-09 22:22:52,469 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/S2023/BE/3141906.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:22:52,469 [WARNING] Download failed with status: 403
+2026-05-09 22:22:54,651 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1ebHZ7yFbIuSzKSQE-vpAvL18jL3WlS_p/view?usp=share_link
+2026-05-09 22:22:56,568 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1wh2rGOvfUnpRgPDR67XrtB-KW6s-mNbe/view?usp=share_link
+2026-05-09 22:22:58,820 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1iFmfmc8km-lVlEhkh8glTzg7TXWg1rPp/view?usp=share_link
+2026-05-09 22:23:00,662 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/1AB-67ZG_96tY4Ude6l_o0ulE9j80SfbX/view?usp=share_link
+2026-05-09 22:23:03,264 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1edsk7jRS6WKV1qUDvgWFZ73AsxcVAYaB/view?usp=share_link
+2026-05-09 22:23:04,889 [INFO] Downloading resource: summer-2020 from https://drive.google.com/file/d/1IzzdEDaai8kGQkWrYYX-768hfu266NUR/view?usp=share_link
+2026-05-09 22:23:07,066 [INFO] Downloading resource: winter-2023 from https://gtu.ac.in/uploads/W2023/BE/3141907.pdf
+2026-05-09 22:23:08,569 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/W2023/BE/3141907.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:23:08,569 [WARNING] Download failed with status: 403
+2026-05-09 22:23:11,306 [INFO] Downloading resource: summer-2023 from https://gtu.ac.in/uploads/S2023/BE/3141907.pdf
+2026-05-09 22:23:12,860 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/S2023/BE/3141907.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:23:12,860 [WARNING] Download failed with status: 403
+2026-05-09 22:23:14,966 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/116EW1kGJS0SdGtvr2j1IcuhlthOfBq45/view?usp=share_link
+2026-05-09 22:23:17,865 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/15JDFc6jKBxscZAu9uy2iKPu-qx-5wOdZ/view?usp=share_link
+2026-05-09 22:23:20,108 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1gt6Z7K2fPZ0nHF0XceVorrySSrZISK72/view?usp=share_link
+2026-05-09 22:23:23,003 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/1P2wDjmmmIMBr3N3ljxho2Y_x6eRPRhpS/view?usp=share_link
+2026-05-09 22:23:25,509 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1vsHe4yn3gj5QoLP7kQDOFAxux_Dd2sxu/view?usp=share_link
+2026-05-09 22:23:27,660 [INFO] Downloading resource: summer-2020 from https://drive.google.com/file/d/1RPG7Y67XVuuR9jMJaTbQt90Aj0_Dprmq/view?usp=share_link
+2026-05-09 22:23:29,920 [INFO] Downloading resource: summer-2023 from https://gtu.ac.in/uploads/S2023/BE/3141908.pdf
+2026-05-09 22:23:31,849 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/S2023/BE/3141908.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:23:31,850 [WARNING] Download failed with status: 403
+2026-05-09 22:23:33,794 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1EeivCTegVKR8fyL3VwTl0epqlCfKg3tF/view?usp=share_link
+2026-05-09 22:23:36,375 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1vmHzU9bUfDG6xVoojr8-z4kuJQ9ROaz3/view?usp=share_link
+2026-05-09 22:23:38,826 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1O2HL8A6JfBdQrOyiHGnymDebKBNyMOM4/view?usp=share_link
+2026-05-09 22:23:40,562 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/14hGhGDYU_mcyPI-RpsH335-9oj67a5Q_/view?usp=share_link
+2026-05-09 22:23:42,131 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1fCd6jobUzh51xfw4pyj3_n25elooBde_/view?usp=share_link
+2026-05-09 22:23:43,737 [INFO] Downloading resource: summer-2020 from https://drive.google.com/file/d/1wsQ5wTsGWriXMVvFL765HZbrJ2fnWZGi/view?usp=share_link
+2026-05-09 22:23:46,196 [INFO] Downloading resource: summer-2023 from https://gtu.ac.in/uploads/S2023/BE/3141909.pdf
+2026-05-09 22:23:47,534 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/S2023/BE/3141909.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:23:47,535 [WARNING] Download failed with status: 403
+2026-05-09 22:23:49,965 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1lWywuNNtTe6ymUshTcnF5uTL2rGDdFfI/view?usp=share_link
+2026-05-09 22:23:52,389 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1vYna6JlXUMsQE0QqCeHttHOsPzu5hGlT/view?usp=share_link
+2026-05-09 22:23:54,613 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/18iAPeTfNK1WDp-dYihYeuf395X038_7F/view?usp=share_link
+2026-05-09 22:23:57,301 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/1xd_CZDbDmoA_qDgcd0sndRMLJ91VP66u/view?usp=share_link
+2026-05-09 22:23:59,529 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/12QOP7XQzI7WGE8j1ZNTjYA9Wjal4TzFb/view?usp=share_link
+2026-05-09 22:24:01,923 [INFO] Downloading resource: summer-2020 from https://drive.google.com/file/d/1mpc0wpzWmMlhd9T-Pbub25zENaT4rNnb/view?usp=share_link
+2026-05-09 22:24:04,822 [INFO] State: SEM4_SECTION | Depth: 3 | URL: https://gtustudy.in/civil-engineering-sem-4-old-paper/
+2026-05-09 22:24:16,770 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1mhUme7z14pMtjkuLEl6Jx90kgZuuYw1E/view?usp=share_link
+2026-05-09 22:24:19,483 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1CJaYiqXSy32gpTTA-rxlEYLiFTqJMOSO/view?usp=share_link
+2026-05-09 22:24:21,585 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/10OsUsb55KlteVmW2i8r3i70I6O8blhHT/view?usp=share_link
+2026-05-09 22:24:24,407 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/15D5KgaH7_OO9-VOho5B1nsLQXMlsa8Vj/view?usp=share_link
+2026-05-09 22:24:26,396 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1MbFyKX_XYhVB4rGpRwN9IKogZuD6953T/view?usp=share_link
+2026-05-09 22:24:29,104 [INFO] Downloading resource: summer-2020 from https://drive.google.com/file/d/1-0fmtPw4RdN6Sxz_tajc4sZ3nNm7O2eA/view?usp=share_link
+2026-05-09 22:24:31,978 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1JQkcAzRdY5E5Dnad0reeKv6tI3SQ9rl4/view?usp=share_link
+2026-05-09 22:24:33,662 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1n5fF8mvj_H-SqmqJVaBbfuwZiJg4mfoi/view?usp=share_link
+2026-05-09 22:24:36,488 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1auvTo6_fDkdFXe53Z_QzJEWlOfxNn850/view?usp=share_link
+2026-05-09 22:24:38,203 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/13YdR67P4du1dbEI_Ku6R1Oc3bfpzxb9x/view?usp=share_link
+2026-05-09 22:24:40,489 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1kTkaTyD87meu9HQ5_Djq9cwDCOaY54yC/view?usp=share_link
+2026-05-09 22:24:43,067 [INFO] Downloading resource: summer-2020 from https://drive.google.com/file/d/1OrGj6Eaj4DaYC-fnkhMaiRMmSvupNYt_/view?usp=share_link
+2026-05-09 22:24:45,460 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1Aq3tbext59DhGmU5AnbJhHgSuYXedoK0/view?usp=share_link
+2026-05-09 22:24:47,674 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1FuSO1bm3sBe7CtxCW_s1A5HzLCdB6OKg/view?usp=share_link
+2026-05-09 22:24:49,995 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/18MFdoA30mOURl_-N2GAl4S9LRUsrKh0l/view?usp=share_link
+2026-05-09 22:24:51,530 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/15dIBd3LrUfP2HJRGHtwTX-4cDPgbpyab/view?usp=share_link
+2026-05-09 22:24:53,171 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/10doWSTH-M1w2xTJdYfnnLkPzSWb3iD31/view?usp=share_link
+2026-05-09 22:24:55,045 [INFO] Downloading resource: summer-2020 from https://drive.google.com/file/d/1jC_WPKcrSm8Mx0t2Qdy7B2mzE8KENrZ1/view?usp=share_link
+2026-05-09 22:24:58,043 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1Wer8RsHOMIKDEf33S9Us3fXvx60Wp1ah/view?usp=share_link
+2026-05-09 22:25:00,410 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1NAiAguclJyYGXkrWFOajMoBEnqCFcsvO/view?usp=share_link
+2026-05-09 22:25:02,108 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1JvUR6-i0DC76_tL0L50DUYBy7o0-C4Nl/view?usp=share_link
+2026-05-09 22:25:04,415 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/1JZD2tr1jtJYcSqu9lNiHv9N5QzuaAy3g/view?usp=share_link
+2026-05-09 22:25:06,925 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1zDs2_fnFEuvp3RdQDLsavqVAoyWQIVUY/view?usp=share_link
+2026-05-09 22:25:09,035 [INFO] Downloading resource: summer-2020 from https://drive.google.com/file/d/1S28TjhLkZQ2HrT-3Z0XlwRkitFuCQj41/view?usp=share_link
+2026-05-09 22:25:11,803 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1sngTbmndaEKfl3hntghI4ENUvKs93pyj/view?usp=share_link
+2026-05-09 22:25:13,627 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1yv1WQcKvREPiBnnIBvNcZcbwhNBW7Rth/view?usp=share_link
+2026-05-09 22:25:15,942 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/12yLlU5f53anQUOU6IqojHrGcjeCeI901/view?usp=share_link
+2026-05-09 22:25:17,699 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/16kKHhRghUHQG4JArpj2BiPYtdmhEBzNs/view?usp=share_link
+2026-05-09 22:25:19,253 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/10kO_tZdiLPvhbQuXeXE9BM4uyJJ7PXl4/view?usp=share_link
+2026-05-09 22:25:20,896 [INFO] Downloading resource: summer-2020 from https://drive.google.com/file/d/1hXUcx-2x1HHs9OD8VOlB2C7lfjW7WWZD/view?usp=share_link
+2026-05-09 22:25:22,479 [INFO] State: SEM4_SECTION | Depth: 3 | URL: https://gtustudy.in/electrical-engineering-sem-4-old-papers/
+2026-05-09 22:25:33,542 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1L0VlRS5gp8-RxIMLpcfi9F8Klbn9yM6t/view?usp=share_link
+2026-05-09 22:25:35,647 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1xGXBD2tMcfpIergsjszZ_qiwuRQOQl36/view?usp=share_link
+2026-05-09 22:25:38,152 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/18FvFIRwWG9JAHmRhhiKli65zJT5yBbQD/view?usp=share_link
+2026-05-09 22:25:39,874 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/11pmBdYiqTTpdyURYwccJfP-uMzSRsty9/view?usp=share_link
+2026-05-09 22:25:41,661 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1T4suWS__q7AoFlcoETwkKj0jbQ9Bni0W/view?usp=share_link
+2026-05-09 22:25:43,242 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1goteJdBnpcRAi-_Al_LQ-bDMn7qz6xSW/view?usp=share_link
+2026-05-09 22:25:45,841 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1aHWy1Yw0xFkzdriPBwBHcL7aSMTTjkFs/view?usp=share_link
+2026-05-09 22:25:47,955 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/12PyoYt4aIM2pM97vuZDIJDzSIpBsN27v/view?usp=share_link
+2026-05-09 22:25:49,914 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1P2Nol93fGu2QGn6SZmflllQFFqKfa2qL/view?usp=share_link
+2026-05-09 22:25:52,332 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/1wP4_N9tbYalFXminNj_8JxTPgeHuXID9/view?usp=share_link
+2026-05-09 22:25:54,266 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1DvPU8WtLDZKzJUsrewa0bPRFbvaN5keb/view?usp=share_link
+2026-05-09 22:25:56,976 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1VeKAkHI6nOvZVexubN2gOLg3qiYBO2ZD/view?usp=share_link
+2026-05-09 22:25:59,047 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/13EnklcyI97OJABJLB0V6ds7e3p8S25vX/view?usp=share_link
+2026-05-09 22:26:01,819 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/19n5rBRwSCFoLXbtwNGpE59EUXldXzbzE/view?usp=share_link
+2026-05-09 22:26:03,820 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1kXzoz1NujbsATV4Aa0vbETIStOAYUlUz/view?usp=share_link
+2026-05-09 22:26:06,144 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1gGEvgnKk5STtJs4-bewYqk1hmZLc7ukx/view?usp=share_link
+2026-05-09 22:26:08,326 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1SggHd2AFiTIQI_KT-sxDSepeje127rSN/view?usp=share_link
+2026-05-09 22:26:10,783 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/1y-T3qP3tWkpGwLGcG-R3ZW_LJFgg8UGS/view?usp=share_link
+2026-05-09 22:26:12,621 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1qN2wOBrtQ0doGG7-KCd_3TQt4vxkyMPm/view?usp=share_link
+2026-05-09 22:26:14,979 [INFO] State: SEM4_SECTION | Depth: 3 | URL: https://gtustudy.in/ec-engineering-sem-4-old-paper/
+2026-05-09 22:26:23,309 [INFO] Downloading resource: winter-2023 from https://gtu.ac.in/uploads/W2023/BE/3141002.pdf
+2026-05-09 22:26:25,346 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/W2023/BE/3141002.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:26:25,346 [WARNING] Download failed with status: 403
+2026-05-09 22:26:27,486 [INFO] Downloading resource: summer-2023 from https://gtu.ac.in/uploads/S2023/BE/3141002.pdf
+2026-05-09 22:26:29,121 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/S2023/BE/3141002.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:26:29,127 [WARNING] Download failed with status: 403
+2026-05-09 22:26:31,962 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1Ng_x-_LZNz8UTSeDBLbrHVH3MDWWgT13/view?usp=share_link
+2026-05-09 22:26:34,802 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/18_DN55KIuiZIHBO-3IrXoCCI3QQmxRzw/view?usp=share_link
+2026-05-09 22:26:37,176 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1XC_0-kpc3Ps_9aRbezY4RCLgkBxTatic/view?usp=share_link
+2026-05-09 22:26:39,242 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/1VAmJeZEDCU-PC89Ad5l_itBOCmpx-LVf/view?usp=share_link
+2026-05-09 22:26:41,527 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1CwaG0-XxH4HID2dqQCeNtV4hnHOMZrwk/view?usp=share_link
+2026-05-09 22:26:43,554 [INFO] Downloading resource: summer-2020 from https://drive.google.com/file/d/1_VtZ53KmI7f4wB9wowxOrHFLCiWRHcWa/view?usp=share_link
+2026-05-09 22:26:45,871 [INFO] Downloading resource: winter-2023 from https://gtu.ac.in/uploads/W2023/BE/3141005.pdf
+2026-05-09 22:26:48,112 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/W2023/BE/3141005.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:26:48,113 [WARNING] Download failed with status: 403
+2026-05-09 22:26:50,355 [INFO] Downloading resource: summer-2023 from https://gtu.ac.in/uploads/S2023/BE/3141005.pdf
+2026-05-09 22:26:54,608 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/S2023/BE/3141005.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:26:54,609 [WARNING] Download failed with status: 403
+2026-05-09 22:26:56,117 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1tzG0uU1giQdcQ1ZbEASA2kATYaX7ZKdv/view?usp=share_link
+2026-05-09 22:26:58,888 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1ie7k-rHor7PI7v6KhGGg64oG1CLSKm-x/view?usp=share_link
+2026-05-09 22:27:00,860 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/18Rcs1bf_4zz8pbTghYUk81JknjSu5lhT/view?usp=share_link
+2026-05-09 22:27:02,870 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/14KUr7a6rjb0_F9RRwY2gRx03_dI6mbK4/view?usp=share_link
+2026-05-09 22:27:05,833 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/11u9JWh54K3TOHCoWxYDL3k_io9rBwFwr/view?usp=share_link
+2026-05-09 22:27:07,555 [INFO] Downloading resource: summer-2020 from https://drive.google.com/file/d/1TrQV7jdW3pl9WHB6cOG0hmN6c8uhkdGS/view?usp=share_link
+2026-05-09 22:27:10,408 [INFO] Downloading resource: winter-2023 from https://gtu.ac.in/uploads/W2023/BE/3141007.pdf
+2026-05-09 22:27:15,889 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/W2023/BE/3141007.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:27:15,892 [WARNING] Download failed with status: 403
+2026-05-09 22:27:17,931 [INFO] Downloading resource: summer-2023 from https://gtu.ac.in/uploads/S2023/BE/3141007.pdf
+2026-05-09 22:27:19,840 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/S2023/BE/3141007.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:27:19,840 [WARNING] Download failed with status: 403
+2026-05-09 22:27:22,292 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1meyVzoGcDj4xP1VzQv-9LoqgNRH5DcUE/view?usp=share_link
+2026-05-09 22:27:25,146 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1yQLC0uB8fIngbiZBr2w8dHkkEYTt6-96/view?usp=share_link
+2026-05-09 22:27:27,488 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1Bo35SyN-Jq-mvu5RZ43gHOLq5DZvtWGo/view?usp=share_link
+2026-05-09 22:27:30,224 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/1Q_9_MWZbMlkDF0oVTbqTOfL_A2a2Znoo/view?usp=share_link
+2026-05-09 22:27:32,160 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1NIReXppxX1eLsUtdrVmiqHJ_4-NeE5er/view?usp=share_link
+2026-05-09 22:27:34,940 [INFO] Downloading resource: summer-2020 from https://drive.google.com/file/d/1j-9evL5VDjUBxfntJqACmaqQaS5y65xg/view?usp=share_link
+2026-05-09 22:27:36,869 [INFO] Downloading resource: summer-2023 from https://gtu.ac.in/uploads/S2023/BE/3141008.pdf
+2026-05-09 22:27:38,767 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/S2023/BE/3141008.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:27:38,767 [WARNING] Download failed with status: 403
+2026-05-09 22:27:41,138 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1c8wIEZQBe5ZpDjcOY-orActvaOLGLq1m/view?usp=share_link
+2026-05-09 22:27:43,354 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1o3hLraPbg0jdzGjlJ6RK3kO7ok9Ngi0b/view?usp=share_link
+2026-05-09 22:27:45,758 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1IMsh3lf0XwFS0yUwn2hMyP0eWgUAEsU5/view?usp=share_link
+2026-05-09 22:27:47,263 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/16cUYtV5ojwrmZ5Z8dFrvjLUimqpukpCC/view?usp=share_link
+2026-05-09 22:27:49,856 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1eDe8GvoVKp9zVE4TpMf9CeHZlhlx2zpH/view?usp=share_link
+2026-05-09 22:27:51,774 [INFO] Downloading resource: summer-2020 from https://drive.google.com/file/d/1i3f04Nlb6u8YfjTI55DlhklMAgyV98Ky/view?usp=share_link
+2026-05-09 22:27:54,530 [INFO] Downloading resource: winter-2023 from https://gtu.ac.in/uploads/W2023/BE/3141009.pdf
+2026-05-09 22:27:58,567 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/W2023/BE/3141009.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:27:58,568 [WARNING] Download failed with status: 403
+2026-05-09 22:28:01,370 [INFO] Downloading resource: summer-2023 from https://gtu.ac.in/uploads/S2023/BE/3141009.pdf
+2026-05-09 22:28:03,773 [INFO] HTTP Request: GET https://gtu.ac.in/uploads/S2023/BE/3141009.pdf "HTTP/1.1 403 Forbidden"
+2026-05-09 22:28:03,774 [WARNING] Download failed with status: 403
+2026-05-09 22:28:05,444 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1LKI9E4gwaSmKjSSqrj4VskRIfKAOopqy/view?usp=share_link
+2026-05-09 22:28:06,959 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1sd1vQRUjYLsT9D2YidUWRSY40L4MpuCw/view?usp=share_link
+2026-05-09 22:28:08,803 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1g5YSYFpgm1C9sZsIPNfoqOf5QFeIdAC4/view?usp=share_link
+2026-05-09 22:28:11,293 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/1aVOogc1GXBV7uJ0TlYOsO8y-lfPZMuQl/view?usp=share_link
+2026-05-09 22:28:12,954 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1MZoPVHdH3s4h8yj0E6WM_Tk9U9wB6ZeF/view?usp=share_link
+2026-05-09 22:28:15,030 [INFO] Downloading resource: summer-2020 from https://drive.google.com/file/d/1oH-kvAummowmxV2UUs8Xt5F7DWPNLlr7/view?usp=share_link
+2026-05-09 22:28:17,165 [INFO] State: SEM4_SECTION | Depth: 3 | URL: https://gtustudy.in/automobile-engineering-sem-4-old-paper/
+2026-05-09 22:28:25,936 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1ZjUEKzg1E0jSL0Hbx410AseahB0NEGBi/view?usp=share_link
+2026-05-09 22:28:28,488 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1Z-OvT4PiQwvMxE0OkxycNMK7rhVYzhZI/view?usp=share_link
+2026-05-09 22:28:30,499 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1BgnZ2z_vv6oiko8Og4bRtrmbdAc7-Di8/view?usp=share_link
+2026-05-09 22:28:32,661 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/18WNzqKFmpIRiPj4sZuItr7FYkyacdyV9/view?usp=share_link
+2026-05-09 22:28:35,278 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1OrL0iyQqZsEpu-O8Zl1wCNwqWR2wfVNR/view?usp=share_link
+2026-05-09 22:28:36,917 [INFO] Downloading resource: summer-2020 from https://drive.google.com/file/d/1SD2jxOfAHYvlM037kjNwkXWMiavgAOPK/view?usp=share_link
+2026-05-09 22:28:39,634 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1l_pXY0IKriA1u6U5SJMXGpdm_TWyVaZg/view?usp=share_link
+2026-05-09 22:28:42,475 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1G70--lh7GwQpEGRvM9PX0HX3rBRdyUUD/view?usp=share_link
+2026-05-09 22:28:45,436 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1g78_ccrDrxkQW8GHFLFcWjRMhsdi4mGE/view?usp=share_link
+2026-05-09 22:28:48,217 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/1Xg8ZZZUr60yWqAgFUHHl-isRs6TwerpI/view?usp=share_link
+2026-05-09 22:28:49,884 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1mqK925iv76euek26WxwQTK_s1MkvpQSz/view?usp=share_link
+2026-05-09 22:28:52,534 [INFO] Downloading resource: summer-2020 from https://drive.google.com/file/d/1o_0hjw9E_MzgDG-eMYZ9RVrDz_xWAYZQ/view?usp=share_link
+2026-05-09 22:28:54,344 [INFO] State: SEM4_SECTION | Depth: 3 | URL: https://gtustudy.in/chemical-engineering-sem-4-old-paper/
+2026-05-09 22:29:05,433 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/137UEPWjR2EOQ6d8Q9rgGLvxR0PIcoWY6/view?usp=share_link
+2026-05-09 22:29:08,359 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/18sq44d-AAWbVI3iiq-44SQDOVlVQs0A9/view?usp=share_link
+2026-05-09 22:29:10,588 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1f6KVdfsX7KUrqN53YchbzD_GRwhPoMSe/view?usp=share_link
+2026-05-09 22:29:12,353 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/1shDFYskvE0B4pdq-F0ij1dOaSwcLww8K/view?usp=share_link
+2026-05-09 22:29:14,700 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1zqEIuZQ7y7TFd_J94hstau2kpz9-SXZP/view?usp=share_link
+2026-05-09 22:29:16,864 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1dsbAzEqfz5uGuR2IzCExVRIiylkbxl5R/view?usp=share_link
+2026-05-09 22:29:18,588 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1HMfg5APdBXkBXM2vFIrwUCUwBHI4BA10/view?usp=share_link
+2026-05-09 22:29:21,517 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1P1AW6CLaJSr2f7yECJSTBMheYfhI-a5V/view?usp=share_link
+2026-05-09 22:29:23,406 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/1kYFClJx_OEEgp0TzAxlFlG-cmoL_urdv/view?usp=share_link
+2026-05-09 22:29:25,867 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1KrJQoapKdC7ZmbsgCTOp8Sl9DBr_lkyI/view?usp=share_link
+2026-05-09 22:29:27,871 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1GEEmhLU3LB6wDGeu1J81wtYPaslagb5q/view?usp=share_link
+2026-05-09 22:29:30,533 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1VAfbAk_6zibfIfvziojGPn6vdocUcXgc/view?usp=share_link
+2026-05-09 22:29:33,481 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1QGDcff8-zgLz6KNp2SOUuLF5iNFpx4b5/view?usp=share_link
+2026-05-09 22:29:36,264 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/1g-axeRmsAMlYLQ4VCsEuKiCMDHzi3Pru/view?usp=share_link
+2026-05-09 22:29:38,099 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1PHATaMvzbLNg1Q-cXUtQJ17EYUWSBJCw/view?usp=share_link
+2026-05-09 22:29:39,716 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1Y_msXe-hcgEieEdmd1a9Um6ojdBGnVNc/view?usp=share_link
+2026-05-09 22:29:41,981 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1euovSmvdDyAJu38IIYYXYMUHTanahs_b/view?usp=share_link
+2026-05-09 22:29:44,763 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1EDwUjSXzgcIBMYZH4bqdR7WMpgaQIRzm/view?usp=share_link
+2026-05-09 22:29:46,927 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/1sMizKM7IprRRiM35xvSr89YAn0eVoNjs/view?usp=share_link
+2026-05-09 22:29:49,789 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/178IO4ICgV_Buq8eKRy7okFauJ4imTZ7M/view?usp=share_link
+2026-05-09 22:29:52,252 [INFO] Downloading resource: winter-2022 from https://drive.google.com/file/d/1R4E1PqWboV3ScMxiKgc-9WoWsKqhZGtN/view?usp=share_link
+2026-05-09 22:29:54,763 [INFO] Downloading resource: summer-2022 from https://drive.google.com/file/d/1gN28mHosFsbB6P8cyOg5dndOt-PtJQQq/view?usp=share_link
+2026-05-09 22:29:56,896 [INFO] Downloading resource: winter-2021 from https://drive.google.com/file/d/1hlsSpNW-Qh_Sik28U4JD9t42B1Lha3Wy/view?usp=share_link
+2026-05-09 22:29:58,850 [INFO] Downloading resource: summer-2021 from https://drive.google.com/file/d/1FHc-447Y0QDEpgcGQb3QKDOqZ51EmHcE/view?usp=share_link
+2026-05-09 22:30:01,817 [INFO] Downloading resource: winter-2020 from https://drive.google.com/file/d/1J9nU8AX8En0wVHp1Y1632plesNODhf4z/view?usp=share_link
+2026-05-09 22:30:04,039 [INFO] State: RESOURCE_PAGE | Depth: 3 | URL: https://gtustudy.in/gtu-paper-solution/
+2026-05-09 22:30:14,233 [INFO] State: CE_SECTION | Depth: 3 | URL: https://gtustudy.in/gtu-computer-engineering-old-paper-solution/
+2026-05-09 22:30:22,671 [INFO] State: SEM4_SECTION | Depth: 3 | URL: https://gtustudy.in/gtu-computer-engineering-sem-4-year-paper-solution/
+2026-05-09 22:30:32,013 [INFO] State: SEM4_SECTION | Depth: 3 | URL: https://gtustudy.in/information-technology-sem-4-all-gtu-paper-solution/
+2026-05-09 22:30:40,312 [INFO] State: RESOURCE_PAGE | Depth: 3 | URL: https://gtustudy.in/gtu-books-study-material/
+2026-05-09 22:30:52,172 [INFO] State: SEM4_SECTION | Depth: 3 | URL: https://gtustudy.in/gtu-computer-engineering-sem-4-all-books/
+2026-05-09 22:31:03,143 [INFO] Downloading resource: download from https://www.dropbox.com/scl/fi/x47lga22pm7cs7h8rbfkf/3140702-OS-Gtustudy.in.pdf?rlkey=xkvr6wgu1xz37kdfr3v44vwvz&dl=0
+2026-05-09 22:31:05,291 [INFO] HTTP Request: GET https://www.dropbox.com/scl/fi/x47lga22pm7cs7h8rbfkf/3140702-OS-Gtustudy.in.pdf?rlkey=xkvr6wgu1xz37kdfr3v44vwvz&dl=0 "HTTP/1.1 200 OK"
+2026-05-09 22:31:08,348 [INFO] Downloading resource: download from https://www.dropbox.com/scl/fi/4a8hban0n1jd7atlmqyy8/3140707-COA-Gtustudy.in.pdf?rlkey=u7cjy0vy17kstt0s2g5qrpkka&dl=0
+2026-05-09 22:31:10,495 [INFO] HTTP Request: GET https://www.dropbox.com/scl/fi/4a8hban0n1jd7atlmqyy8/3140707-COA-Gtustudy.in.pdf?rlkey=u7cjy0vy17kstt0s2g5qrpkka&dl=0 "HTTP/1.1 200 OK"
+2026-05-09 22:31:13,743 [INFO] Downloading resource: download from https://www.dropbox.com/scl/fi/bfn1ip7qajcy1g5iej8vq/3140708-DM-Gtustudy.in.pdf?rlkey=zd40zsakfga3v4ie6bi1hsh4t&dl=0
+2026-05-09 22:31:13,743 [INFO] File already exists, skipping.
+2026-05-09 22:31:13,743 [INFO] Downloading resource: download from https://www.dropbox.com/scl/fi/j9msnpaeorwgy8rkpujb9/3140705-OOP1-Gtustudy.in.pdf?rlkey=nzgqyoqefqh1dw7dtzdm50gy5&dl=0
+2026-05-09 22:31:13,743 [INFO] File already exists, skipping.
+2026-05-09 22:31:13,743 [INFO] Downloading resource: download from https://www.dropbox.com/scl/fi/3dei82lo65n2uvc3i1prp/3140709-PEM-Gtustudy.in.pdf?rlkey=06ieihgqk9qztx3ofo4wkxk36&dl=0
+2026-05-09 22:31:13,743 [INFO] File already exists, skipping.
+2026-05-09 22:31:13,743 [INFO] Downloading resource: download from https://www.mbit.edu.in/wp-content/uploads/2020/05/computer-systems-Architecture.pdf
+2026-05-09 22:31:13,743 [INFO] File already exists, skipping.
+2026-05-09 22:31:13,743 [INFO] Downloading resource: download from https://drive.uqu.edu.sa/_/mskhayat/files/MySubjects/2017SS%20Operating%20Systems/Abraham%20Silberschatz-Operating%20System%20Concepts%20(9th,2012_12).pdf
+2026-05-09 22:31:13,743 [INFO] File already exists, skipping.
+2026-05-09 22:31:13,743 [INFO] Downloading resource: download from https://drive.google.com/file/d/1bUeZip5eubmiZZqZCCUZxH77oqJBQsO9/edit
+2026-05-09 22:31:13,743 [INFO] File already exists, skipping.
+2026-05-09 22:31:13,743 [INFO] Downloading resource: download from https://drive.google.com/file/d/1VJ4aVJ9JYOvQ1HGJwoiG9drp1bg18z3W
+2026-05-09 22:31:13,743 [INFO] File already exists, skipping.
+2026-05-09 22:31:13,743 [INFO] Downloading resource: download from https://drive.google.com/file/d/1nUgaI70_7tDiRb2v48C86Vm7urZhvy-f
+2026-05-09 22:31:13,743 [INFO] File already exists, skipping.
+2026-05-09 22:31:13,744 [INFO] Downloading resource: downlaod from https://drive.google.com/file/d/14Ci5UayaCk6XRCiWgc6U4c3dnahXoiOe
+2026-05-09 22:31:16,320 [INFO] Downloading resource: download from https://drive.google.com/file/d/1GSDnGW6IfiH97tdXXyStUeRN8ciFHYoi
+2026-05-09 22:31:16,320 [INFO] File already exists, skipping.
+2026-05-09 22:31:16,325 [INFO] State: SEM4_SECTION | Depth: 3 | URL: https://gtustudy.in/computer-engineering-sem4-books-and-study-material-2/
+2026-05-09 22:31:26,394 [INFO] State: SEM4_SECTION | Depth: 3 | URL: https://gtustudy.in/gtu-chemical-engineering-sem4-gtu-study-material/
+2026-05-09 22:31:35,987 [INFO] Downloading resource: nmce hand written notes from https://drive.google.com/file/d/1PhYMNzoVgEByNl1ZZs1f11V5DQPD1oBl/view?usp=share_link
+2026-05-09 22:31:37,958 [INFO] Downloading resource: download from https://drive.google.com/file/d/1130iCmzXKdLod9uSJOb9zIY9pjTJ2Hxd/view?usp=share_link
+2026-05-09 22:31:37,958 [INFO] File already exists, skipping.
+2026-05-09 22:31:37,958 [INFO] Downloading resource: download from https://drive.google.com/file/d/16uX8UJo-wtelSSXZA9XoZEu1VewPL1jU/view?usp=share_link
+2026-05-09 22:31:37,959 [INFO] File already exists, skipping.
+2026-05-09 22:31:37,959 [INFO] Downloading resource: download from https://drive.google.com/file/d/1qGU5gOCixZmtaj-VtvEXsYJzIqp1FY6s/view?usp=share_link
+2026-05-09 22:31:37,959 [INFO] File already exists, skipping.
+2026-05-09 22:31:37,959 [INFO] Downloading resource: download from https://drive.google.com/file/d/1vDD-3JFf1XX8L8CFcJ1bLWlAij8FPSvd/view?usp=share_link
+2026-05-09 22:31:37,959 [INFO] File already exists, skipping.
+2026-05-09 22:31:37,959 [INFO] Downloading resource: download from https://drive.google.com/file/d/1EWqrXQSbX8BiM4oZtqbpwp3745lyvaJO/view?usp=share_link
+2026-05-09 22:31:37,959 [INFO] File already exists, skipping.
+2026-05-09 22:31:37,959 [INFO] Downloading resource: download from https://drive.google.com/file/d/1p98Pjv8Cqk2kuP5f_51jdKe0jGXLkDVv/view?usp=share_link
+2026-05-09 22:31:37,960 [INFO] File already exists, skipping.
+2026-05-09 22:31:37,960 [INFO] Downloading resource:  from https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3141901.pdf
+2026-05-09 22:31:39,832 [INFO] HTTP Request: GET https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/3141901.pdf "HTTP/1.1 200 OK"
+2026-05-09 22:31:43,700 [INFO] Downloading resource: download from https://drive.google.com/file/d/1gwTZ-K-a2QnTFUGUiTRFoFFn0haR5hbx/view?usp=share_link
+2026-05-09 22:31:43,700 [INFO] File already exists, skipping.
+2026-05-09 22:31:43,700 [INFO] Downloading resource: download from https://drive.google.com/file/d/14kCaosK7WbcHPl1AkSTdcmecXMjLQrST/view?usp=share_link
+2026-05-09 22:31:43,700 [INFO] File already exists, skipping.
+2026-05-09 22:31:43,700 [INFO] Downloading resource: download from https://drive.google.com/file/d/1cG1STv9b-spXeh0To8Qg1XLiqwJHRCw0/view?usp=share_link
+2026-05-09 22:31:43,700 [INFO] File already exists, skipping.
+2026-05-09 22:31:43,701 [INFO] Downloading resource: heat transfer imp gtu question from https://drive.google.com/drive/folders/1Pd0vII5VBIqqj3-KEl-6d0llBMQfLCWk?usp=share_link
+2026-05-09 22:31:45,215 [INFO] Downloading resource: chemical engineering thermodynamics ii imp gtu question from https://drive.google.com/drive/u/0/folders/1D8j4h90v7JQDUOCPCVBNCiRtmrFfQQ6F
+2026-05-09 22:31:46,934 [INFO] Downloading resource: unit processes & chemical technology imp gtu question from https://drive.google.com/drive/folders/1KxjctssqhG8xGDSvPYvFMDm2VoYftoh_?usp=share_link
+2026-05-09 22:31:48,924 [INFO] Downloading resource: pollution control & safety management imp gtu question from https://drive.google.com/drive/folders/10mSpguRVV-CQyOE0jLCMNNQ8VRnbu4Fw?usp=share_link
+2026-05-09 22:31:51,131 [INFO] Downloading resource: numerical methods in chemical engineering imp gtu question from https://drive.google.com/drive/folders/16B5WTNR_ffSkcVvADKjLqjg2-umkrUjv?usp=share_link
+2026-05-09 22:31:53,295 [INFO] State: RESOURCE_PAGE | Depth: 3 | URL: https://gtustudy.in/gtu-be-information-technology-old-papers/
+2026-05-09 22:32:02,836 [INFO] State: RESOURCE_PAGE | Depth: 3 | URL: https://gtustudy.in/gtu-be-mechanical-engineering-old-papers/
+2026-05-09 22:32:14,400 [INFO] State: RESOURCE_PAGE | Depth: 3 | URL: https://gtustudy.in/gtu-be-civil-engineering-old-papers/
+2026-05-09 22:32:23,796 [INFO] State: RESOURCE_PAGE | Depth: 3 | URL: https://gtustudy.in/gtu-be-electrical-engineering-old-papers/
+2026-05-09 22:32:32,811 [INFO] State: RESOURCE_PAGE | Depth: 3 | URL: https://gtustudy.in/gtu-be-electronics-communication-engineering-old-papers/
+2026-05-09 22:32:40,945 [INFO] State: RESOURCE_PAGE | Depth: 3 | URL: https://gtustudy.in/gtu-be-automobile-engineering-old-papers/
+2026-05-09 22:32:50,931 [INFO] State: RESOURCE_PAGE | Depth: 3 | URL: https://gtustudy.in/gtu-be-chemical-engineering-old-papers/
+2026-05-09 22:33:02,688 [INFO] State: RESOURCE_PAGE | Depth: 3 | URL: https://gtustudy.in/category/old-paper/
+2026-05-09 22:33:13,049 [INFO] State: RESOURCE_PAGE | Depth: 3 | URL: https://gtustudy.in/tag/old-paper/
+2026-05-09 22:33:20,785 [INFO] State: RESOURCE_PAGE | Depth: 3 | URL: https://gtustudy.in/tag/old-papers/
+2026-05-09 22:33:31,126 [INFO] State: CE_SECTION | Depth: 2 | URL: https://gtustudy.in/tag/computer-engineering/
+2026-05-09 22:33:44,167 [INFO] State: CE_SECTION | Depth: 3 | URL: https://gtustudy.in/computer-engineering-sem-3-youtube-material/
+2026-05-09 22:33:53,004 [INFO] State: CE_SECTION | Depth: 3 | URL: https://gtustudy.in/category/computer-engineering/
+2026-05-09 22:34:02,259 [INFO] State: CE_SECTION | Depth: 3 | URL: https://gtustudy.in/computer-organization-architecture-summer-2022-gtu-paper-solution-3140707/
+2026-05-09 22:34:13,204 [INFO] Downloading resource: click here from https://drive.google.com/file/d/1J3B5fy-FgsvJEQOBfjRandz7HtHyycsU/view
+2026-05-09 22:34:16,179 [INFO] State: RESOURCE_PAGE | Depth: 3 | URL: https://gtustudy.in/category/paper-solution/

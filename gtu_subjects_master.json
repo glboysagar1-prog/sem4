@@ -1,0 +1,62 @@
+[
+    {
+        "subject_name": "Operating System",
+        "subject_code": "3140702",
+        "semester": 4,
+        "branch": "CE",
+        "theory_hours": 3,
+        "practical_hours": 2,
+        "credit_structure": "4",
+        "key_topics": ["Process Management", "Memory Management", "File Systems", "Virtualization", "Deadlocks"]
+    },
+    {
+        "subject_name": "Object Oriented Programming using Java",
+        "subject_code": "3140705",
+        "semester": 4,
+        "branch": "CE",
+        "theory_hours": 3,
+        "practical_hours": 4,
+        "credit_structure": "5",
+        "key_topics": ["Classes & Objects", "Inheritance", "Polymorphism", "Exception Handling", "Multithreading", "Applets/Swings"]
+    },
+    {
+        "subject_name": "Computer Organization & Architecture",
+        "subject_code": "3140707",
+        "semester": 4,
+        "branch": "CE",
+        "theory_hours": 3,
+        "practical_hours": 2,
+        "credit_structure": "4",
+        "key_topics": ["Instruction Sets", "ALU Design", "Control Unit", "Pipelining", "Memory Hierarchy"]
+    },
+    {
+        "subject_name": "Discrete Mathematics",
+        "subject_code": "3140708",
+        "semester": 4,
+        "branch": "CE",
+        "theory_hours": 3,
+        "practical_hours": 2,
+        "credit_structure": "4",
+        "key_topics": ["Set Theory", "Propositional Logic", "Lattices", "Graph Theory", "Algebraic Structures"]
+    },
+    {
+        "subject_name": "Principles of Economics and Management",
+        "subject_code": "3140709",
+        "semester": 4,
+        "branch": "CE",
+        "theory_hours": 3,
+        "practical_hours": 0,
+        "credit_structure": "3",
+        "key_topics": ["Microeconomics", "Macroeconomics", "Production Functions", "Market Structures", "Management Principles"]
+    },
+    {
+        "subject_name": "Numerical Methods and Software Analysis",
+        "subject_code": "3140706",
+        "semester": 4,
+        "branch": "CE",
+        "theory_hours": 3,
+        "practical_hours": 0,
+        "credit_structure": "3",
+        "key_topics": ["Root Finding", "Interpolation", "Numerical Integration", "Differential Equations"]
+    }
+]

@@ -1,0 +1,191 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-sans)}
+.wrap{padding:1.5rem 0.5rem}
+.title-row{display:flex;align-items:center;gap:10px;margin-bottom:4px}
+.sys-title{font-size:17px;font-weight:500;color:var(--color-text-primary)}
+.sys-sub{font-size:12px;color:var(--color-text-secondary);margin-bottom:1.5rem}
+.layer-label{font-size:10px;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;color:var(--color-text-secondary);margin-bottom:6px;padding-left:2px}
+.layer{margin-bottom:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.card{flex:1;min-width:140px;background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:10px 12px;position:relative}
+.card-icon{font-size:18px;margin-bottom:5px}
+.card-title{font-size:12px;font-weight:500;color:var(--color-text-primary);margin-bottom:3px}
+.card-desc{font-size:11px;color:var(--color-text-secondary);line-height:1.5}
+.badge{display:inline-block;font-size:10px;font-weight:500;padding:1px 7px;border-radius:20px;margin-top:5px}
+.b-blue{background:var(--color-background-info);color:var(--color-text-info)}
+.b-green{background:var(--color-background-success);color:var(--color-text-success)}
+.b-warn{background:var(--color-background-warning);color:var(--color-text-warning)}
+.b-danger{background:var(--color-background-danger);color:var(--color-text-danger)}
+.b-gray{background:var(--color-background-secondary);color:var(--color-text-secondary)}
+.accent-left-blue{border-left:3px solid #378ADD}
+.accent-left-purple{border-left:3px solid #7F77DD}
+.accent-left-teal{border-left:3px solid #1D9E75}
+.accent-left-amber{border-left:3px solid #EF9F27}
+.accent-left-coral{border-left:3px solid #D85A30}
+.arrow-row{display:flex;align-items:center;justify-content:center;gap:4px;color:var(--color-text-secondary);font-size:11px;margin:4px 0}
+.divider{border:none;border-top:0.5px dashed var(--color-border-tertiary);margin:16px 0}
+.flow-pill{display:inline-flex;align-items:center;gap:5px;background:var(--color-background-secondary);border:0.5px solid var(--color-border-tertiary);border-radius:20px;padding:3px 10px;font-size:11px;color:var(--color-text-secondary)}
+.flow-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:10px}
+.flow-arrow{color:var(--color-text-secondary);font-size:13px}
+.legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;padding-top:10px;border-top:0.5px solid var(--color-border-tertiary)}
+.leg-item{display:flex;align-items:center;gap:5px;font-size:10px;color:var(--color-text-secondary)}
+.leg-dot{width:8px;height:8px;border-radius:50%}
+</style>
+
+<div class="wrap">
+  <h2 class="sr-only">GTU AI Learning Tool — NotebookLM + Gemma 4 System Architecture</h2>
+  <div class="sys-title">GTU AI Learning System — Architecture</div>
+  <div class="sys-sub">NotebookLM (knowledge layer) + Gemma 4 (intelligence layer) + Learning Science (methodology layer)</div>
+
+  <div class="layer">
+    <div class="layer-label"><i class="ti ti-upload" aria-hidden="true"></i> Layer 1 — Input &amp; ingestion</div>
+    <div class="row">
+      <div class="card accent-left-blue">
+        <div class="card-icon"><i class="ti ti-file-text" aria-hidden="true" style="color:#378ADD"></i></div>
+        <div class="card-title">GTU Study Material</div>
+        <div class="card-desc">PDFs, past papers, syllabus, textbook chapters, lecture notes</div>
+        <span class="badge b-blue">NotebookLM source</span>
+      </div>
+      <div class="card accent-left-blue">
+        <div class="card-icon"><i class="ti ti-video" aria-hidden="true" style="color:#378ADD"></i></div>
+        <div class="card-title">YouTube Lectures</div>
+        <div class="card-desc">Auto-transcribed and ingested via NotebookLM's YouTube URL support</div>
+        <span class="badge b-blue">NotebookLM source</span>
+      </div>
+      <div class="card accent-left-blue">
+        <div class="card-icon"><i class="ti ti-photo-scan" aria-hidden="true" style="color:#378ADD"></i></div>
+        <div class="card-title">Handwritten Notes / Images</div>
+        <div class="card-desc">Gemma 4's OCR + handwriting recognition converts photos to searchable text</div>
+        <span class="badge b-green">Gemma 4 OCR</span>
+      </div>
+      <div class="card accent-left-blue">
+        <div class="card-icon"><i class="ti ti-link" aria-hidden="true" style="color:#378ADD"></i></div>
+        <div class="card-title">Web Sources &amp; Docs</div>
+        <div class="card-desc">Google Docs, Slides, websites — all supported natively by NotebookLM</div>
+        <span class="badge b-blue">NotebookLM source</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="arrow-row"><i class="ti ti-arrow-down" aria-hidden="true"></i> processed into knowledge store</div>
+
+  <div class="layer">
+    <div class="layer-label"><i class="ti ti-database" aria-hidden="true"></i> Layer 2 — NotebookLM knowledge engine</div>
+    <div class="row">
+      <div class="card accent-left-purple">
+        <div class="card-icon"><i class="ti ti-brain" aria-hidden="true" style="color:#7F77DD"></i></div>
+        <div class="card-title">Source-Grounded RAG</div>
+        <div class="card-desc">Answers always cite the exact source passage — no hallucinations outside your uploads</div>
+        <span class="badge b-gray">NotebookLM core</span>
+      </div>
+      <div class="card accent-left-purple">
+        <div class="card-icon"><i class="ti ti-headphones" aria-hidden="true" style="color:#7F77DD"></i></div>
+        <div class="card-title">Audio Overviews</div>
+        <div class="card-desc">Converts any unit/topic into a podcast-style 2-host conversation. Great for commute learning</div>
+        <span class="badge b-gray">NotebookLM feature</span>
+      </div>
+      <div class="card accent-left-purple">
+        <div class="card-icon"><i class="ti ti-sitemap" aria-hidden="true" style="color:#7F77DD"></i></div>
+        <div class="card-title">Mind Maps</div>
+        <div class="card-desc">Interactive topic graph auto-generated from sources. Instantly shows how concepts connect</div>
+        <span class="badge b-gray">NotebookLM feature</span>
+      </div>
+      <div class="card accent-left-purple">
+        <div class="card-icon"><i class="ti ti-cards" aria-hidden="true" style="color:#7F77DD"></i></div>
+        <div class="card-title">Flashcards + Study Guides</div>
+        <div class="card-desc">Auto-generates Q&amp;A flashcards, briefing docs, and discussion questions from your sources</div>
+        <span class="badge b-gray">NotebookLM feature</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="arrow-row"><i class="ti ti-arrow-down" aria-hidden="true"></i> enriched by local AI reasoning</div>
+
+  <div class="layer">
+    <div class="layer-label"><i class="ti ti-cpu" aria-hidden="true"></i> Layer 3 — Gemma 4 intelligence layer (local / on-device)</div>
+    <div class="row">
+      <div class="card accent-left-teal">
+        <div class="card-icon"><i class="ti ti-bulb" aria-hidden="true" style="color:#1D9E75"></i></div>
+        <div class="card-title">Adaptive Question Generation</div>
+        <div class="card-desc">Gemma 4's reasoning mode generates new GTU-style 3/4/7-mark questions from topics, not just repeating past papers</div>
+        <span class="badge b-green">Gemma 4 reasoning</span>
+      </div>
+      <div class="card accent-left-teal">
+        <div class="card-icon"><i class="ti ti-message-chatbot" aria-hidden="true" style="color:#1D9E75"></i></div>
+        <div class="card-title">Hinglish Tutor Bot</div>
+        <div class="card-desc">Runs locally via Gemma 4 E4B. Students ask questions in Hinglish — gets explained in their natural language</div>
+        <span class="badge b-green">Gemma 4 multilingual</span>
+      </div>
+      <div class="card accent-left-teal">
+        <div class="card-icon"><i class="ti ti-chart-line" aria-hidden="true" style="color:#1D9E75"></i></div>
+        <div class="card-title">Spaced Repetition Scheduler</div>
+        <div class="card-desc">Gemma 4 tracks quiz performance and schedules next review using optimal forgetting-curve intervals</div>
+        <span class="badge b-green">Gemma 4 agentic</span>
+      </div>
+      <div class="card accent-left-teal">
+        <div class="card-icon"><i class="ti ti-pencil-check" aria-hidden="true" style="color:#1D9E75"></i></div>
+        <div class="card-title">Answer Evaluator</div>
+        <div class="card-desc">Student types a practice answer → Gemma 4 grades it against GTU mark scheme and suggests improvements</div>
+        <span class="badge b-green">Gemma 4 reasoning</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="arrow-row"><i class="ti ti-arrow-down" aria-hidden="true"></i> delivered through learning science methods</div>
+
+  <div class="layer">
+    <div class="layer-label"><i class="ti ti-school" aria-hidden="true"></i> Layer 4 — Learning science output layer</div>
+    <div class="row">
+      <div class="card accent-left-amber">
+        <div class="card-icon"><i class="ti ti-repeat" aria-hidden="true" style="color:#EF9F27"></i></div>
+        <div class="card-title">Spaced Repetition Engine</div>
+        <div class="card-desc">Daily 15-min review sessions auto-scheduled. Ebbinghaus curve prevents forgetting across all 5 exam subjects</div>
+        <span class="badge b-warn">Active recall</span>
+      </div>
+      <div class="card accent-left-amber">
+        <div class="card-icon"><i class="ti ti-arrows-shuffle" aria-hidden="true" style="color:#EF9F27"></i></div>
+        <div class="card-title">Interleaved Practice Mode</div>
+        <div class="card-desc">Questions from Unit 2, 4, 1 mixed in one session — proven to outperform blocked studying for exam recall</div>
+        <span class="badge b-warn">Interleaving</span>
+      </div>
+      <div class="card accent-left-amber">
+        <div class="card-icon"><i class="ti ti-writing" aria-hidden="true" style="color:#EF9F27"></i></div>
+        <div class="card-title">Feynman Mode</div>
+        <div class="card-desc">Student explains a concept in simple text → Gemma 4 identifies gaps and asks targeted follow-up questions</div>
+        <span class="badge b-warn">Feynman technique</span>
+      </div>
+      <div class="card accent-left-amber">
+        <div class="card-icon"><i class="ti ti-clock-play" aria-hidden="true" style="color:#EF9F27"></i></div>
+        <div class="card-title">Timed Mock Exams</div>
+        <div class="card-desc">Full 70-mark GTU mock paper, timed at 150 min, auto-graded with mark-scheme feedback from Gemma 4</div>
+        <span class="badge b-warn">Testing effect</span>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="layer-label"><i class="ti ti-route" aria-hidden="true"></i> Data flow — student session</div>
+  <div class="flow-row">
+    <div class="flow-pill"><i class="ti ti-user" aria-hidden="true"></i> Student uploads GTU PDFs</div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-pill"><i class="ti ti-notebook" aria-hidden="true"></i> NotebookLM indexes + generates flashcards</div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-pill"><i class="ti ti-cpu" aria-hidden="true"></i> Gemma 4 schedules spaced review</div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-pill"><i class="ti ti-pencil" aria-hidden="true"></i> Student attempts practice Q</div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-pill"><i class="ti ti-check" aria-hidden="true"></i> Gemma 4 grades + feedback</div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-pill"><i class="ti ti-loop" aria-hidden="true"></i> Repeat at optimal interval</div>
+  </div>
+
+  <div class="legend">
+    <div class="leg-item"><div class="leg-dot" style="background:#378ADD"></div> Input layer</div>
+    <div class="leg-item"><div class="leg-dot" style="background:#7F77DD"></div> NotebookLM</div>
+    <div class="leg-item"><div class="leg-dot" style="background:#1D9E75"></div> Gemma 4 (local)</div>
+    <div class="leg-item"><div class="leg-dot" style="background:#EF9F27"></div> Learning science outputs</div>
+  </div>
+</div>
